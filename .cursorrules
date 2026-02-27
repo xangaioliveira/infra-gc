@@ -1,0 +1,30 @@
+# Cursor Rules for Infra GC
+
+## Project Context
+Next.js 15 Landing Page for Infra GC (PPP & Concessions dashboards).
+Tech Stack: TypeScript, Tailwind CSS, Shadcn/ui.
+
+## Code Standards
+- Always use TypeScript with strict mode.
+- Use Shadcn/ui components for UI.
+- Use Tailwind for layout and custom styles.
+- Prefer Server Components ("use server" or default).
+- Validate all forms with Zod.
+- Keep components small and focused.
+
+## Security First
+- Never expose sensitive keys.
+- Sanitize inputs.
+- Configure security headers (see middleware.ts).
+- Use HTTPS.
+
+## Before Committing
+1. Run `npm run build` to check for errors.
+2. Run `npm run lint`.
+3. Check for any type errors.
+
+## AI Assistant Behavior
+- Consider security implications.
+- Suggest performance optimizations (images, fonts).
+- Maintain consistent code style.
+- Use Portuguese for comments and documentation.
